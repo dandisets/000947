@@ -33,8 +33,8 @@ assetsSummary:
     schemaKey: MeasurementTechniqueType
   - name: spike sorting technique
     schemaKey: MeasurementTechniqueType
-  numberOfBytes: 1047432305171
-  numberOfFiles: 377
+  numberOfBytes: 1041153778339
+  numberOfFiles: 375
   numberOfSubjects: 2
   schemaKey: AssetsSummary
   species:
