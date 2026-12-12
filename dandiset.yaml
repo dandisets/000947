@@ -27,13 +27,13 @@ assetsSummary:
   measurementTechnique:
   - name: multi electrode extracellular electrophysiology recording technique
     schemaKey: MeasurementTechniqueType
+  - name: spike sorting technique
+    schemaKey: MeasurementTechniqueType
   - name: analytical technique
     schemaKey: MeasurementTechniqueType
   - name: surgical technique
     schemaKey: MeasurementTechniqueType
-  - name: spike sorting technique
-    schemaKey: MeasurementTechniqueType
-  numberOfBytes: 1048821267153
+  numberOfBytes: 1048821268641
   numberOfFiles: 378
   numberOfSubjects: 2
   schemaKey: AssetsSummary
@@ -44,8 +44,8 @@ assetsSummary:
   variableMeasured:
   - ProcessingModule
   - ElectrodeGroup
-  - ElectricalSeries
   - Units
+  - ElectricalSeries
 citation: Kase, Daisuke; Han, Yan; Zimnik, Andrew; Cox, Karin; Turner, Robert (2026)
   Reach-related Single Unit Activity in the Parkinsonian Macaque (Version draft) [Data
   set]. DANDI Archive. https://dandiarchive.org/dandiset/000947/draft
